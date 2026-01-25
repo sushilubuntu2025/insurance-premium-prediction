@@ -18,7 +18,7 @@ app = FastAPI()
 @app.on_event("startup")
 def load_model():
     global model
-    with open("model.pkl", "rb") as f:
+    with open("models/model.pkl", "rb") as f:
         model = pickle.load(f)
 
 tier_1_cities = ["Mumbai", "Delhi", "Bangalore", "Chennai", "Kolkata", "Hyderabad", "Pune"]
